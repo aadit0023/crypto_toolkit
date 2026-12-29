@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+keys/
+*.pem
+*.enc
+*.dec
+*.sig
+*.sha256
+encrypted_message.txt
